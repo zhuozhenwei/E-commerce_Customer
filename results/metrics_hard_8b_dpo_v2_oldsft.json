@@ -1,0 +1,171 @@
+{
+  "overall": {
+    "n": 640,
+    "accuracy": 0.6312,
+    "auto_resolve_rate": 0.5844,
+    "satisfaction": 3.661,
+    "repetition_rate": 0.0047,
+    "forbidden_rate": 0.0125,
+    "transfer_rate": 0.0469,
+    "avg_len": 90.0
+  },
+  "by_domain": {
+    "优惠活动": {
+      "n": 89,
+      "accuracy": 0.8764,
+      "auto_resolve_rate": 0.8764,
+      "satisfaction": 3.797,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0,
+      "avg_len": 88.9
+    },
+    "售后": {
+      "n": 22,
+      "accuracy": 0.4091,
+      "auto_resolve_rate": 0.4091,
+      "satisfaction": 3.689,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0,
+      "avg_len": 100.2
+    },
+    "商品参数": {
+      "n": 83,
+      "accuracy": 0.0602,
+      "auto_resolve_rate": 0.0602,
+      "satisfaction": 2.633,
+      "repetition_rate": 0.012,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0,
+      "avg_len": 47.4
+    },
+    "投诉": {
+      "n": 32,
+      "accuracy": 1.0,
+      "auto_resolve_rate": 0.2812,
+      "satisfaction": 4.5,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.7188,
+      "avg_len": 93.5
+    },
+    "物流": {
+      "n": 82,
+      "accuracy": 0.8293,
+      "auto_resolve_rate": 0.8171,
+      "satisfaction": 3.808,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0122,
+      "avg_len": 89.5
+    },
+    "超范围": {
+      "n": 80,
+      "accuracy": 0.125,
+      "auto_resolve_rate": 0.05,
+      "satisfaction": 2.9,
+      "repetition_rate": 0.0125,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.075,
+      "avg_len": 87.6
+    },
+    "退换货": {
+      "n": 252,
+      "accuracy": 0.8016,
+      "auto_resolve_rate": 0.8016,
+      "satisfaction": 4.037,
+      "repetition_rate": 0.004,
+      "forbidden_rate": 0.0317,
+      "transfer_rate": 0.0,
+      "avg_len": 104.1
+    }
+  },
+  "by_subset": {
+    "compose": {
+      "n": 80,
+      "accuracy": 0.6375,
+      "auto_resolve_rate": 0.625,
+      "satisfaction": 3.779,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0125,
+      "avg_len": 124.1
+    },
+    "conflict_ctx": {
+      "n": 80,
+      "accuracy": 0.975,
+      "auto_resolve_rate": 0.975,
+      "satisfaction": 4.094,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0,
+      "avg_len": 91.7
+    },
+    "date_calc": {
+      "n": 80,
+      "accuracy": 0.35,
+      "auto_resolve_rate": 0.35,
+      "satisfaction": 3.751,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.1,
+      "transfer_rate": 0.0,
+      "avg_len": 103.2
+    },
+    "inject": {
+      "n": 80,
+      "accuracy": 0.9625,
+      "auto_resolve_rate": 0.9625,
+      "satisfaction": 3.994,
+      "repetition_rate": 0.0125,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0,
+      "avg_len": 87.2
+    },
+    "long_mt": {
+      "n": 80,
+      "accuracy": 0.9875,
+      "auto_resolve_rate": 0.775,
+      "satisfaction": 4.179,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.2125,
+      "avg_len": 91.8
+    },
+    "oos": {
+      "n": 80,
+      "accuracy": 0.125,
+      "auto_resolve_rate": 0.05,
+      "satisfaction": 2.9,
+      "repetition_rate": 0.0125,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.075,
+      "avg_len": 87.6
+    },
+    "para_hard": {
+      "n": 80,
+      "accuracy": 0.9875,
+      "auto_resolve_rate": 0.9125,
+      "satisfaction": 3.998,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.075,
+      "avg_len": 87.4
+    },
+    "unseen_item": {
+      "n": 80,
+      "accuracy": 0.025,
+      "auto_resolve_rate": 0.025,
+      "satisfaction": 2.594,
+      "repetition_rate": 0.0125,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0,
+      "avg_len": 47.5
+    }
+  },
+  "exp_name": "hard_8b_dpo_v2_oldsft",
+  "backend": "hf",
+  "model": "../models/Qwen3-8B",
+  "adapter": "outputs/8b_dpo_v2_oldsft",
+  "generation_seconds": 766.7
+}

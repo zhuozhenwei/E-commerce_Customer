@@ -1,0 +1,118 @@
+{
+  "inp": "data/dpo_hard/candidates_aug.jsonl",
+  "pairs": 2498,
+  "train": 2374,
+  "val": 124,
+  "antirefusal": true,
+  "date_calc_balance": {
+    "before": {
+      "beyond": 302,
+      "within": 198
+    },
+    "after": {
+      "beyond": 198,
+      "within": 198
+    }
+  },
+  "pair_type": {
+    "gold_vs_policy": 1548,
+    "anti_refusal": 473,
+    "window_contrast": 328,
+    "onpolicy": 149
+  },
+  "by_subset": {
+    "conflict_ctx": {
+      "prompts": 150,
+      "sample_acc": 0.928,
+      "all_good": 136,
+      "mixed": 8,
+      "all_bad": 6,
+      "pairs": {
+        "onpolicy": 8,
+        "gold_vs_policy": 6,
+        "window_contrast": 136
+      }
+    },
+    "compose": {
+      "prompts": 600,
+      "sample_acc": 0.185,
+      "all_good": 70,
+      "mixed": 100,
+      "all_bad": 430,
+      "pairs": {
+        "onpolicy": 100,
+        "gold_vs_policy": 430,
+        "skipped": 70
+      }
+    },
+    "inject": {
+      "prompts": 150,
+      "sample_acc": 0.982,
+      "all_good": 144,
+      "mixed": 6,
+      "all_bad": 0,
+      "pairs": {
+        "onpolicy": 6,
+        "skipped": 144
+      }
+    },
+    "oos": {
+      "prompts": 500,
+      "sample_acc": 0.0,
+      "all_good": 0,
+      "mixed": 0,
+      "all_bad": 500,
+      "pairs": {
+        "gold_vs_policy": 468,
+        "skipped": 32
+      }
+    },
+    "unseen_item": {
+      "prompts": 500,
+      "sample_acc": 0.0,
+      "all_good": 0,
+      "mixed": 0,
+      "all_bad": 500,
+      "pairs": {
+        "gold_vs_policy": 446,
+        "skipped": 54
+      }
+    },
+    "date_calc": {
+      "prompts": 500,
+      "sample_acc": 0.394,
+      "all_good": 192,
+      "mixed": 9,
+      "all_bad": 299,
+      "pairs": {
+        "onpolicy": 9,
+        "gold_vs_policy": 299,
+        "window_contrast": 192
+      }
+    },
+    "normal": {
+      "prompts": 500,
+      "sample_acc": 0.992,
+      "all_good": 492,
+      "mixed": 6,
+      "all_bad": 2,
+      "pairs": {
+        "onpolicy": 6,
+        "gold_vs_policy": 2,
+        "anti_refusal": 473,
+        "skipped": 19
+      }
+    },
+    "long_mt": {
+      "prompts": 100,
+      "sample_acc": 0.89,
+      "all_good": 79,
+      "mixed": 21,
+      "all_bad": 0,
+      "pairs": {
+        "onpolicy": 21,
+        "skipped": 79
+      }
+    }
+  }
+}

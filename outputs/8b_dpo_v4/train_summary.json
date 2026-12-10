@@ -1,0 +1,14 @@
+{
+  "exp_name": "8b_dpo_v4",
+  "beta": 0.1,
+  "loss_type": "sigmoid",
+  "lr": 5e-06,
+  "rpo_alpha": 0.5,
+  "train_file": "train_v4.jsonl",
+  "pairs": 1183,
+  "train_loss": 0.467,
+  "eval_rewards_accuracy": 0.9354838728904724,
+  "eval_rewards_margin": 1.7500197887420654,
+  "peak_mem_gb": 12.93,
+  "train_minutes": 54.4
+}

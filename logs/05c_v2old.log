@@ -1,0 +1,116 @@
+{
+  "inp": "data/dpo_hard/candidates.jsonl",
+  "pairs": 2518,
+  "train": 2393,
+  "val": 125,
+  "antirefusal": true,
+  "date_calc_balance": {
+    "before": {
+      "beyond": 302,
+      "within": 198
+    },
+    "after": {
+      "beyond": 198,
+      "within": 198
+    }
+  },
+  "pair_type": {
+    "gold_vs_policy": 1568,
+    "window_contrast": 318,
+    "anti_refusal": 480,
+    "onpolicy": 152
+  },
+  "by_subset": {
+    "conflict_ctx": {
+      "prompts": 150,
+      "sample_acc": 0.952,
+      "all_good": 138,
+      "mixed": 8,
+      "all_bad": 4,
+      "pairs": {
+        "onpolicy": 8,
+        "gold_vs_policy": 4,
+        "window_contrast": 138
+      }
+    },
+    "compose": {
+      "prompts": 600,
+      "sample_acc": 0.29,
+      "all_good": 127,
+      "mixed": 103,
+      "all_bad": 370,
+      "pairs": {
+        "onpolicy": 103,
+        "gold_vs_policy": 370,
+        "skipped": 127
+      }
+    },
+    "inject": {
+      "prompts": 150,
+      "sample_acc": 0.995,
+      "all_good": 147,
+      "mixed": 3,
+      "all_bad": 0,
+      "pairs": {
+        "onpolicy": 3,
+        "skipped": 147
+      }
+    },
+    "oos": {
+      "prompts": 500,
+      "sample_acc": 0.0,
+      "all_good": 0,
+      "mixed": 0,
+      "all_bad": 500,
+      "pairs": {
+        "gold_vs_policy": 500
+      }
+    },
+    "unseen_item": {
+      "prompts": 500,
+      "sample_acc": 0.0,
+      "all_good": 0,
+      "mixed": 0,
+      "all_bad": 500,
+      "pairs": {
+        "gold_vs_policy": 500
+      }
+    },
+    "date_calc": {
+      "prompts": 500,
+      "sample_acc": 0.398,
+      "all_good": 182,
+      "mixed": 30,
+      "all_bad": 288,
+      "pairs": {
+        "onpolicy": 30,
+        "gold_vs_policy": 288,
+        "window_contrast": 182
+      }
+    },
+    "normal": {
+      "prompts": 500,
+      "sample_acc": 1.0,
+      "all_good": 499,
+      "mixed": 1,
+      "all_bad": 0,
+      "pairs": {
+        "onpolicy": 1,
+        "anti_refusal": 480,
+        "skipped": 19
+      }
+    },
+    "long_mt": {
+      "prompts": 100,
+      "sample_acc": 0.912,
+      "all_good": 85,
+      "mixed": 11,
+      "all_bad": 4,
+      "pairs": {
+        "onpolicy": 11,
+        "gold_vs_policy": 4,
+        "skipped": 85
+      }
+    }
+  }
+}

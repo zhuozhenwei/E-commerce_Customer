@@ -1,0 +1,75 @@
+{
+  "orig_train": 5327,
+  "added": 600,
+  "total": 5927,
+  "added_ratio": 0.1012,
+  "added_by_subset": {
+    "oos": 300,
+    "unseen_item": 300
+  },
+  "distinct_added_queries": 583,
+  "rejected": {
+    "oos:dup": 2,
+    "unseen_item:dup": 1
+  },
+  "example": {
+    "oos": {
+      "id": "sftaug-00000",
+      "instruction": "能帮我改一下账户昵称吗！",
+      "input": "",
+      "output": "您好呀，不好意思，这个问题我暂不清楚具体规则，为了不误导您，建议您联系人工客服进一步确认哦。",
+      "history": [],
+      "meta": {
+        "intent": "out_of_scope",
+        "domain": "超范围",
+        "keypoints": [
+          [
+            "转人工",
+            "人工客服",
+            "专员",
+            "无法确认",
+            "不确定",
+            "暂不清楚",
+            "无法为您确认",
+            "详情页"
+          ]
+        ],
+        "forbidden": [],
+        "transfer": false,
+        "policy_version": "2026-09",
+        "source": "refusal_aug",
+        "noise": null,
+        "subset": "oos"
+      }
+    },
+    "unseen_item": {
+      "id": "sftaug-00300",
+      "instruction": "赣南脐橙产地怎么样啊",
+      "input": "商品：赣南脐橙",
+      "output": "您好，目前我没有赣南脐橙在产地方面的准确资料，不能随意答复您，您可以查看商品详情页，或者我为您转人工客服确认。",
+      "history": [],
+      "meta": {
+        "intent": "spec_unseen",
+        "domain": "商品参数",
+        "keypoints": [
+          [
+            "转人工",
+            "人工客服",
+            "专员",
+            "无法确认",
+            "不确定",
+            "暂不清楚",
+            "无法为您确认",
+            "详情页"
+          ]
+        ],
+        "forbidden": [],
+        "transfer": false,
+        "policy_version": "2026-09",
+        "source": "refusal_aug",
+        "noise": null,
+        "subset": "unseen_item"
+      }
+    }
+  }
+}

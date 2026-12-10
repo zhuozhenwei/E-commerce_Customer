@@ -1,0 +1,16 @@
+{
+  "exp_name": "cpu_sft_r16",
+  "base_model": "../models/Qwen3-0.6B",
+  "qlora": false,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "target_modules": "q_proj,v_proj",
+  "lr": 0.0002,
+  "epochs": 3,
+  "train_samples": 5327,
+  "trainable_params": 2293760,
+  "train_loss": 0.1965,
+  "eval_loss": 0.0599,
+  "peak_mem_gb": 0.0,
+  "train_minutes": 529.8
+}

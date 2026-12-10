@@ -1,0 +1,12 @@
+
+# Generated Python cache and training artifacts
+__pycache__/
+*.py[cod]
+/outputs/**/checkpoint-*/
+/outputs/**/*.safetensors
+/outputs/**/*.pt
+/outputs/**/*.pth
+/outputs/**/*.bin
+/outputs/**/*.ckpt
+/outputs/**/*.onnx
+/outputs/**/*.gguf

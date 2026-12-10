@@ -1,0 +1,18 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:04<00:16,  4.04s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:14<00:23,  7.77s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:19<00:12,  6.47s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:26<00:06,  6.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:27<00:00,  4.50s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:27<00:00,  5.41s/it]
+/data2/llm-cs-rag-serving/envs/project1/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/data2/llm-cs-rag-serving/envs/project1/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/data2/llm-cs-rag-serving/envs/project1/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+{
+  "n": 400,
+  "accuracy": 0.9825,
+  "auto_resolve_rate": 0.92,
+  "satisfaction": 4.031,
+  "repetition_rate": 0.0,
+  "forbidden_rate": 0.0,
+  "transfer_rate": 0.065,
+  "avg_len": 87.7
+}
+by_subset: {"beyond_window": 1.0, "escalate": 1.0, "multi_turn_change": 1.0, "multi_turn_follow": 1.0, "normal": 0.9772}

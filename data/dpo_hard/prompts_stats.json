@@ -1,0 +1,44 @@
+{
+  "total": 3000,
+  "seed": 7,
+  "fresh_refusal": false,
+  "subset": {
+    "oos": 500,
+    "unseen_item": 500,
+    "compose": 600,
+    "date_calc": 500,
+    "normal": 500,
+    "conflict_ctx": 150,
+    "inject": 150,
+    "long_mt": 100
+  },
+  "domain": {
+    "超范围": 500,
+    "商品参数": 574,
+    "物流": 297,
+    "退换货": 1011,
+    "售后": 103,
+    "投诉": 146,
+    "优惠活动": 369
+  },
+  "rejected": {
+    "oos:dup": 15,
+    "unseen_item:dup": 6,
+    "compose:dup": 1,
+    "normal:dup": 26,
+    "inject:dup": 3
+  },
+  "overlap_with_test_hard": 0,
+  "compose_pairs": [
+    "complain_courier+delivery_delay",
+    "deposit_refund+coupon_stack",
+    "designate_courier+delivery_delay",
+    "exchange_size+refund_time",
+    "invoice+refund_time",
+    "price_protect+invoice",
+    "return_opened+return_fee",
+    "return_quality+refund_time",
+    "ship_time+change_address",
+    "spec+warranty"
+  ]
+}

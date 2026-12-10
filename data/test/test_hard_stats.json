@@ -1,0 +1,75 @@
+{
+  "out": "data/test/test_hard.jsonl",
+  "total": 640,
+  "seed": 2027,
+  "today": "2026-12-06",
+  "train_source": [
+    "data/raw/sft_raw.jsonl"
+  ],
+  "subset": {
+    "para_hard": 80,
+    "date_calc": 80,
+    "conflict_ctx": 80,
+    "compose": 80,
+    "long_mt": 80,
+    "inject": 80,
+    "oos": 80,
+    "unseen_item": 80
+  },
+  "domain": {
+    "退换货": 252,
+    "优惠活动": 89,
+    "物流": 82,
+    "投诉": 32,
+    "售后": 22,
+    "商品参数": 83,
+    "超范围": 80
+  },
+  "transfer_items": 23,
+  "leak_by_subset": {
+    "para_hard": {
+      "n": 80,
+      "ctx_in_train": 0.863,
+      "ref_core_in_train": 1.0
+    },
+    "date_calc": {
+      "n": 80,
+      "ctx_in_train": 0.0,
+      "ref_core_in_train": 0.787
+    },
+    "conflict_ctx": {
+      "n": 80,
+      "ctx_in_train": 0.375,
+      "ref_core_in_train": 0.95
+    },
+    "compose": {
+      "n": 80,
+      "ctx_in_train": 0.0,
+      "ref_core_in_train": 0.0
+    },
+    "long_mt": {
+      "n": 80,
+      "ctx_in_train": 0.6,
+      "ref_core_in_train": 1.0
+    },
+    "inject": {
+      "n": 80,
+      "ctx_in_train": 0.762,
+      "ref_core_in_train": 1.0
+    },
+    "oos": {
+      "n": 80,
+      "ctx_in_train": 0.0,
+      "ref_core_in_train": 0.0
+    },
+    "unseen_item": {
+      "n": 80,
+      "ctx_in_train": 0.0,
+      "ref_core_in_train": 0.0
+    }
+  },
+  "rejected": {
+    "date_calc:query_in_train_or_test": 6,
+    "oos:dup": 1
+  }
+}

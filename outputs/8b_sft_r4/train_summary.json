@@ -1,0 +1,16 @@
+{
+  "exp_name": "8b_sft_r4",
+  "base_model": "../models/Qwen3-8B",
+  "qlora": true,
+  "lora_r": 4,
+  "lora_alpha": 8,
+  "target_modules": "q_proj,v_proj",
+  "lr": 0.0002,
+  "epochs": 3.0,
+  "train_samples": 5327,
+  "trainable_params": 1916928,
+  "train_loss": 0.2124,
+  "eval_loss": 0.0587,
+  "peak_mem_gb": 7.07,
+  "train_minutes": 117.3
+}

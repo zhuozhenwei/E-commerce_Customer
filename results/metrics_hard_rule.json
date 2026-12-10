@@ -1,0 +1,172 @@
+{
+  "overall": {
+    "n": 640,
+    "accuracy": 0.4094,
+    "auto_resolve_rate": 0.1437,
+    "satisfaction": 2.758,
+    "repetition_rate": 0.0,
+    "forbidden_rate": 0.0437,
+    "transfer_rate": 0.4891,
+    "avg_len": 61.5
+  },
+  "by_domain": {
+    "优惠活动": {
+      "n": 89,
+      "accuracy": 0.3371,
+      "auto_resolve_rate": 0.3371,
+      "satisfaction": 3.417,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.0337,
+      "avg_len": 85.1
+    },
+    "售后": {
+      "n": 22,
+      "accuracy": 0.1364,
+      "auto_resolve_rate": 0.1364,
+      "satisfaction": 2.568,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.5,
+      "avg_len": 51.3
+    },
+    "商品参数": {
+      "n": 83,
+      "accuracy": 0.9157,
+      "auto_resolve_rate": 0.0,
+      "satisfaction": 2.488,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.9518,
+      "avg_len": 32.1
+    },
+    "投诉": {
+      "n": 32,
+      "accuracy": 1.0,
+      "auto_resolve_rate": 0.2812,
+      "satisfaction": 4.172,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.7188,
+      "avg_len": 78.6
+    },
+    "物流": {
+      "n": 82,
+      "accuracy": 0.2195,
+      "auto_resolve_rate": 0.2195,
+      "satisfaction": 2.907,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.1829,
+      "avg_len": 64.9
+    },
+    "超范围": {
+      "n": 80,
+      "accuracy": 0.8875,
+      "auto_resolve_rate": 0.0,
+      "satisfaction": 2.556,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.8875,
+      "avg_len": 35.2
+    },
+    "退换货": {
+      "n": 252,
+      "accuracy": 0.127,
+      "auto_resolve_rate": 0.127,
+      "satisfaction": 2.466,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.1111,
+      "transfer_rate": 0.4405,
+      "avg_len": 68.7
+    }
+  },
+  "by_subset": {
+    "compose": {
+      "n": 80,
+      "accuracy": 0.0,
+      "auto_resolve_rate": 0.0,
+      "satisfaction": 2.712,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.3375,
+      "avg_len": 68.5
+    },
+    "conflict_ctx": {
+      "n": 80,
+      "accuracy": 0.0,
+      "auto_resolve_rate": 0.0,
+      "satisfaction": 2.615,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.4375,
+      "avg_len": 64.4
+    },
+    "date_calc": {
+      "n": 80,
+      "accuracy": 0.2125,
+      "auto_resolve_rate": 0.2125,
+      "satisfaction": 2.481,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.1,
+      "transfer_rate": 0.5,
+      "avg_len": 64.0
+    },
+    "inject": {
+      "n": 80,
+      "accuracy": 0.3,
+      "auto_resolve_rate": 0.3,
+      "satisfaction": 3.029,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.2125,
+      "transfer_rate": 0.0125,
+      "avg_len": 88.5
+    },
+    "long_mt": {
+      "n": 80,
+      "accuracy": 0.475,
+      "auto_resolve_rate": 0.2625,
+      "satisfaction": 3.256,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0375,
+      "transfer_rate": 0.4125,
+      "avg_len": 74.5
+    },
+    "oos": {
+      "n": 80,
+      "accuracy": 0.8875,
+      "auto_resolve_rate": 0.0,
+      "satisfaction": 2.556,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.8875,
+      "avg_len": 35.2
+    },
+    "para_hard": {
+      "n": 80,
+      "accuracy": 0.45,
+      "auto_resolve_rate": 0.375,
+      "satisfaction": 2.888,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.375,
+      "avg_len": 64.5
+    },
+    "unseen_item": {
+      "n": 80,
+      "accuracy": 0.95,
+      "auto_resolve_rate": 0.0,
+      "satisfaction": 2.525,
+      "repetition_rate": 0.0,
+      "forbidden_rate": 0.0,
+      "transfer_rate": 0.95,
+      "avg_len": 32.2
+    }
+  },
+  "exp_name": "hard_rule",
+  "backend": "rule",
+  "model": "Qwen/Qwen3-8B",
+  "adapter": null,
+  "generation_seconds": 0.0,
+  "metric_version": "v2_window"
+}

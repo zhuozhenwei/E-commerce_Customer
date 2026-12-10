@@ -1,0 +1,28 @@
+{
+  "raw": 12000,
+  "after_empty": 12000,
+  "after_short": 10999,
+  "after_policy_conflict": 10474,
+  "after_exact_dedup": 6210,
+  "after_near_dedup": 5607,
+  "final": 5607,
+  "train": 5327,
+  "val": 280,
+  "removed_by_noise_tag": {
+    "short_reply": 996,
+    "outdated_policy": 735,
+    "duplicate": 4662
+  },
+  "kept_noise_leak": {
+    "clean": 5341,
+    "outdated_policy": 266
+  },
+  "train_domain": {
+    "投诉": 587,
+    "售后": 358,
+    "退换货": 1966,
+    "物流": 1439,
+    "商品参数": 237,
+    "优惠活动": 740
+  }
+}
